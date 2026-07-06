@@ -171,7 +171,8 @@ function Footer() {
 const App: React.FC = () => {
   const [dark, setDark] = useState(() => {
     const saved = localStorage.getItem('oci-dark-mode');
-    return saved === 'true';
+    // Default to true unless explicitly saved as false
+    return saved !== 'false';
   });
 
   useEffect(() => {
