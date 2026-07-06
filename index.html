@@ -55,11 +55,11 @@
 
       /* Light Glass */
       .glass-panel {
-        background: rgba(255, 255, 255, 0.25);
+        background: rgba(255, 255, 255, 0.15);
         backdrop-filter: blur(16px);
         -webkit-backdrop-filter: blur(16px);
-        border: 1px solid rgba(255, 255, 255, 0.3);
-        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
         transition: background 0.3s, border-color 0.3s;
       }
 
@@ -74,8 +74,8 @@
 
       /* Dark Glass Overrides */
       .dark .glass-panel {
-        background: rgba(15, 23, 42, 0.6); /* Darker slate */
-        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(15, 23, 42, 0.3); /* More translucent dark */
+        border: 1px solid rgba(255, 255, 255, 0.05);
       }
 
       .dark .glass-card {
@@ -98,17 +98,7 @@
         border-top: 1px solid rgba(255, 255, 255, 0.1);
       }
     </style>
-  <script type="importmap">
-{
-  "imports": {
-    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
-    "react/": "https://esm.sh/react@^19.2.3/",
-    "react": "https://esm.sh/react@^19.2.3",
-    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
-    "lucide-react": "https://esm.sh/lucide-react@^0.561.0"
-  }
-}
-</script>
+
 </head>
   <body>
     <div id="root"></div>
